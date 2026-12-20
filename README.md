@@ -2,7 +2,7 @@
 
 A clean, lightweight AI chat interface that runs in the browser. Sibyl gives you a ChatGPT-style chat window with saved history, a light and dark theme, and a simple way to connect any AI backend.
 
-No frameworks, no build step, no dependencies. Just HTML, CSS and JavaScript.
+Just HTML, CSS and JavaScript.
 
 ## Features
 
